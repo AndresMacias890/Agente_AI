@@ -69,7 +69,7 @@ if pregunta := st.chat_input("¿En qué te puedo ayudar?"):
     ]
     try:
         r = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.8-flash",
             contents=historial,
             config=types.GenerateContentConfig(system_instruction=SYSTEM_PROMPT),
         )
